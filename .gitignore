@@ -1,0 +1,43 @@
+# === Ignore dataset folders ===
+RGB/
+IR/
+
+# ==== DATASETS (never upload) ====
+data/
+*.tif
+*.tiff
+*.json
+
+# ==== MODEL / LARGE ARTIFACTS ====
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.h5
+
+# ==== TABLES (block by default; allow only curated tables later) ====
+*.csv
+*.xlsx
+*.parquet
+
+# ==== PYTHON / OS NOISE ====
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==== TRAINING OUTPUTS ====
+runs/
+outputs/
+logs/
+checkpoints/
