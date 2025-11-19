@@ -30,6 +30,17 @@ The methodology overview used in the thesis is shown below.
 ![Methodology Overview](docs/figures/overview.png)
 
 
+### Annotation Processing (LabelMe → YOLO)
+
+All annotations in this project were created using the **LabelMe** annotation tool.
+
+- Pigs were annotated with **polygon masks** around each animal.
+- These polygons were converted into **axis-aligned bounding boxes**.
+- The bounding boxes were then exported into **YOLO `.txt` format** using  
+  `Annotation_Processing/annot_process_all.py`.
+
+[LabelMe official repository](https://github.com/wkentaro/labelme)
+
 
 ## Citation
 
